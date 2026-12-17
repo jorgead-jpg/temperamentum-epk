@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EPK | Jorge Antúnez Ensamble — TEMPERAMENTUM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #ffffff;
+      background-color: #0d0d0d;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .fondo-portada {
+      position: fixed;
+      inset: 0;
+      background-image: linear-gradient(
+          to bottom,
+          rgba(0, 0, 0, 0.25) 0%,
+          rgba(0, 0, 0, 0.45) 55%,
+          rgba(0, 0, 0, 0.85) 100%
+        ),
+        url("FONDO-PORTADA.jpg");
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      z-index: -1;
+    }
+
+    .hero {
+      min-height: 100vh;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 40px 24px 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .barra-superior {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .etiqueta-epk {
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border: 1px solid rgba(212, 175, 106, 0.5);
+      color: #e6c88a;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(6px);
+    }
+
+    .redes-cabecera {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      position: absolute;
+      top: 28px;
+      right: clamp(90px, 9.5vw, 155px);
+      z-index: 20;
+
+    }
+
+    .redes-cabecera a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.92rem;
+      opacity: 0.88;
+      transition: opacity 0.2s ease, color 0.2s ease;
+    }
+
+    .redes-cabecera a:hover {
+      opacity: 1;
+      color: #e6c88a;
+    }
+
+    .hero-contenido {
+      max-width: 720px;
+      margin: auto 0;
+      padding: 40px 0 40px clamp(24px, 7vw, 100px)
+    }
+
+    .subtitulo-disco {
+      font-family: 'Cinzel', serif;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #d4af6a;
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+
+    h1, h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.08;
+    }
+
+    h1 {
+      font-size: clamp(1.9rem, 3.8vw, 3.1rem);
+      white-space: nowrap;
+      line-height: 1.08;
+      margin-bottom: 20px;
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.65);
+    }
+
+    .contacto-rapido {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 1rem;
+    }
+
+    .contacto-rapido a {
+      color: #ffffff;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(212, 175, 106, 0.5);
+      width: fit-content;
+      padding-bottom: 2px;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .contacto-rapido a:hover {
+      color: #e6c88a;
+      border-color: #e6c88a;
+    }
+
+    .indicador-scroll {
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: none;
+    }
+
+    .contenedor-stacks {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 24px 120px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .tarjeta-stack {
+      position: relative;
+      background: rgba(16, 16, 16, 0.84);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(212, 175, 106, 0.22);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
+    }
+
+    .tarjeta-stack h2 {
+      font-size: 1.7rem;
+      margin-bottom: 12px;
+      color: #f3e5c8;
+    }
+
+    .tarjeta-stack p {
+      color: rgba(255, 255, 255, 0.85);
+    }
+  </style>
+</head>
+<body>
+<div class="selector-idioma">
+  <select id="idioma" aria-label="Cambiar idioma">
+    <option value="es">ES</option>
+    <option value="en">EN</option>
+  </select>
+</div>
+
+<style>
+  .selector-idioma {
+    position: absolute;
+    top: 20px;
+    left: 90px;
+    z-index: 50;
+  }
+  .selector-idioma select {
+    appearance: none;
+    -webkit-appearance: none;
+    background-color: rgba(10, 18, 22, 0.85);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    padding: 6px 30px 6px 14px;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 11px center;
+  }
+</style>
+  <div class="fondo-portada"></div>
+
+  <header class="hero">
+    <div class="barra-superior">
+      <nav class="redes-cabecera" aria-label="Redes sociales">
+        <a href="https://www.instagram.com/jorgeantunezduran?evlk=OXFsMTA0ZHdiZnV5" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect>
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+          </svg>
+        </a>
+        <a href="https://www.facebook.com/share/1ELH8pfUb7/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+          </svg>
+        </a>
+        <a href="https://www.youtube.com/@jorgeantunezmusica" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2.5" y="5.5" width="19" height="13" rx="3.5"></rect>
+            <polygon points="10.2 9.2 15.2 12 10.2 14.8" fill="currentColor" stroke="none"></polygon>
+          </svg>
+        </a>
+      </nav>
+    </div>
+
+    <div class="hero-contenido">
+      <div style="transform: translateY(-60px);">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 14px;">
+          <p class="subtitulo-disco" style="margin-bottom: 0; line-height: 1; font-size: 1.24rem;">TEMPERAMENTUM</p>
+          <span style="font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: #d4af6a; border: 1px solid #d4af6a; padding: 3px 8px; border-radius: 999px;">EPK</span>
+        </div>
+        <h1 style="font-size: clamp(1.9rem, 3.8vw, 3.1rem); white-space: nowrap; line-height: 1.08; margin-bottom: 20px; text-shadow: 0 4px 24px rgba(0, 0, 0, 0.65);">Jorge Antúnez Ensamble</h1>
+        <div class="contacto-rapido" style="margin-top: 6px; font-size: 0.85rem;">
+          <a href="mailto:jorgeantunezpercusion@gmail.com">jorgeantunezpercusion@gmail.com</a>
+          <a href="tel:+34626462801">+34 626 462 801</a>
+        </div>
+      </div>
+
+  </header>
+
+  <main id="contenido" class="contenedor-stacks">
+    <section class="tarjeta-stack">
+      <h2>Biografía y propuesta de fusión</h2>
+      <p>Aquí contaremos la historia del proyecto y qué estilos musicales fusionáis.</p>
+    </section>
+
+    <section class="tarjeta-stack">
+      <h2>Formación e instrumentación</h2>
+      <p>Aquí pondremos los integrantes y qué toca cada uno.</p>
+    </section>
+
+    <section class="tarjeta-stack">
+      <h2>Música, vídeos y descarga</h2>
+      <p>Aquí dejaremos enlaces directos a temas, directos y material de prensa.</p>
+    </section>
+  </main>
+
+</body>
+</html>
