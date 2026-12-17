@@ -263,7 +263,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
 
 <style>
-  /* Amplía el contenedor general y fuerza el centrado de la tarjeta */
   .contenedor-stacks,
   main#contenido {
     max-width: 1440px !important;
@@ -283,6 +282,7 @@
     width: 100% !important;
     margin-left: auto !important;
     margin-right: auto !important;
+    margin-bottom: 1.5rem !important;
     padding: 2.8rem 4rem 2.2rem !important;
     background-color: rgba(15, 14, 12, 0.72) !important;
     backdrop-filter: blur(6px);
@@ -292,41 +292,40 @@
     box-sizing: border-box;
   }
 
-  @media (max-width: 768px) {
-    .contenedor-stacks,
-    main#contenido {
-      width: 95% !important;
-    }
-
-    .tarjeta-stack {
-      padding: 2rem 1.4rem 1.8rem !important;
-    }
+  .tarjeta-concepto .cabecera-superior {
+    position: relative;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    margin-bottom: 0.5rem;
   }
 
-  .cabecera-diccionario {
-    margin-bottom: 0.75rem;
-    line-height: 1.5;
-  }
-
-  .titulo-obra {
+  .tarjeta-concepto .titulo-obra {
+    color: #c89d54;
+    font-size: clamp(1.8rem, 3.2vw, 2.8rem);
     font-weight: 600;
     letter-spacing: 0.16em;
+    text-align: center;
   }
 
-  .definicion-latina {
+  .tarjeta-concepto .definicion-latina {
+    position: absolute;
+    right: 0;
     font-style: italic;
     font-weight: 300;
-    font-size: 0.94em;
+    font-size: clamp(0.9rem, 1.2vw, 1.15rem);
     letter-spacing: 0.03em;
     opacity: 0.82;
-    margin-left: 0.75rem;
+    margin-left: 0;
   }
 
-  .tarjeta-stack h2 {
+  .tarjeta-concepto h2.subtitulo-concepto {
+    text-align: center;
+    font-size: clamp(1.8rem, 3.2vw, 2.8rem);
     font-weight: 400;
     letter-spacing: 0.08em;
-    margin-top: 0.6rem;
-    margin-bottom: 1.35rem;
+    margin-top: 0.25rem;
+    margin-bottom: 1.4rem;
   }
 
   .tarjeta-stack p:last-of-type {
@@ -353,25 +352,45 @@
     width: auto;
     opacity: 0.42;
   }
+
+  @media (max-width: 900px) {
+    .tarjeta-concepto .cabecera-superior {
+      flex-direction: column;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .tarjeta-concepto .definicion-latina {
+      position: static;
+      text-align: center;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .contenedor-stacks,
+    main#contenido {
+      width: 95% !important;
+    }
+
+    .tarjeta-stack {
+      padding: 2rem 1.4rem 1.8rem !important;
+    }
+  }
 </style>
-<section class="tarjeta-stack">
-  <p class="cabecera-diccionario">
+
+<section class="tarjeta-stack tarjeta-concepto">
+  <div class="cabecera-superior">
     <span class="titulo-obra">TEMPERAMENTUM</span>
     <span class="definicion-latina">«adecuada correlación de las partes»</span>
-  </p>
-  <h2>Concepto</h2>
+  </div>
+  <h2 class="subtitulo-concepto">Concepto</h2>
   <p>
-    Proyecto liderado por el percusionista Jorge Antúnez, que en su desarrollo como músico mantiene la idea de fraguar un relato íntimo ,basándose en el dominio de la multipercusión con un set completo y muy versátil, creando un universo propio donde convergen la <em>síncopa cubana</em>, el <em>soniquete flamenco</em>, la <em>armonía moderna</em>, la <em>síntesis electrónica</em> y las <em>proyecciones visuales</em>.
+    Proyecto liderado por el percusionista Jorge Antúnez, que en su desarrollo como músico mantiene la idea de fraguar un relato íntimo, basándose en el dominio de la multipercusión con un set completo y muy versátil, creando un universo propio donde convergen la <em>síncopa cubana</em>, el <em>soniquete flamenco</em>, la <em>armonía moderna</em>, la <em>síntesis electrónica</em> y las <em>proyecciones visuales</em>.
   </p>
   <div class="sello-logo">
     <img src="Recurso%206.png" alt="Sello Temperamentum">
   </div>
 </section>
-
-    <section class="tarjeta-stack">
-      <h2>Música, vídeos y descarga</h2>
-      <p>Aquí dejaremos enlaces directos a temas, directos y material de prensa.</p>
-    </section>
   </main>
 
 </body>
