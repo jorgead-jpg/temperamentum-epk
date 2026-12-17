@@ -258,6 +258,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+
 <style>
   .tarjeta-stack,
   .tarjeta-stack h2,
@@ -266,11 +270,14 @@
   }
 
   .tarjeta-stack {
+    max-width: 920px;
+    width: 100%;
+    padding: 2.5rem 3rem 2rem;
+    background-color: rgba(15, 14, 12, 0.72) !important;
+    backdrop-filter: blur(6px);
     font-weight: 300;
     line-height: 1.9;
     letter-spacing: 0.02em;
-    padding-top: 0.4rem;
-    padding-bottom: 0.4rem;
   }
 
   .cabecera-diccionario {
@@ -299,16 +306,45 @@
     margin-bottom: 1.35rem;
   }
 
-  .tarjeta-stack p:last-child {
+  .tarjeta-stack p:last-of-type {
     text-align: left;
     line-height: 1.95;
+    margin-bottom: 1.8rem;
   }
 
   .tarjeta-stack em {
     padding-right: 0.14em;
     letter-spacing: 0.02em;
   }
+
+  .sello-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1.2rem;
+    padding-top: 0.4rem;
+  }
+
+  .sello-logo img {
+    max-height: 24px;
+    width: auto;
+    opacity: 0.42;
+  }
 </style>
+
+<section class="tarjeta-stack">
+  <p class="cabecera-diccionario">
+    <span class="titulo-obra">TEMPERAMENTUM</span>
+    <span class="definicion-latina">«adecuada correlación de las partes»</span>
+  </p>
+  <h2>Concepto</h2>
+  <p>
+    Proyecto liderado por el multipercusionista Jorge Antúnez, que en su desarrollo como músico consolida un relato personal en <em>Temperamentum</em>: un universo sonoro y escénico donde convergen la <em>síncopa cubana</em>, el <em>flamenco</em>, el <em>jazz</em>, la <em>síntesis electrónica</em> y las <em>proyecciones visuales</em>.
+  </p>
+  <div class="sello-logo">
+    <img src="Recurso%206.png" alt="Sello Temperamentum">
+  </div>
+</section>
   <main id="contenido" class="contenedor-stacks">
     <section class="tarjeta-stack">
     <p class="cabecera-diccionario">
