@@ -266,8 +266,8 @@
   /* Amplía el contenedor general y fuerza el centrado de la tarjeta */
   .contenedor-stacks,
   main#contenido {
-    max-width: 1140px !important;
-    width: 92% !important;
+    max-width: 1440px !important;
+    width: 96% !important;
     margin-left: auto !important;
     margin-right: auto !important;
   }
@@ -279,17 +279,28 @@
   }
 
   .tarjeta-stack {
-    max-width: 1100px !important;
+    max-width: 1400px !important;
     width: 100% !important;
     margin-left: auto !important;
     margin-right: auto !important;
-    padding: 2.8rem 3.5rem 2.2rem !important;
+    padding: 2.8rem 4rem 2.2rem !important;
     background-color: rgba(15, 14, 12, 0.72) !important;
     backdrop-filter: blur(6px);
     font-weight: 300;
     line-height: 1.9;
     letter-spacing: 0.02em;
     box-sizing: border-box;
+  }
+
+  @media (max-width: 768px) {
+    .contenedor-stacks,
+    main#contenido {
+      width: 95% !important;
+    }
+
+    .tarjeta-stack {
+      padding: 2rem 1.4rem 1.8rem !important;
+    }
   }
 
   .cabecera-diccionario {
@@ -343,7 +354,6 @@
     opacity: 0.42;
   }
 </style>
-
 <section class="tarjeta-stack">
   <p class="cabecera-diccionario">
     <span class="titulo-obra">TEMPERAMENTUM</span>
@@ -351,17 +361,12 @@
   </p>
   <h2>Concepto</h2>
   <p>
-    Proyecto liderado por el multipercusionista Jorge Antúnez, que en su desarrollo como músico consolida un relato personal en <em>Temperamentum</em>: un universo sonoro y escénico donde convergen la <em>síncopa cubana</em>, el <em>flamenco</em>, el <em>jazz</em>, la <em>síntesis electrónica</em> y las <em>proyecciones visuales</em>.
+    Proyecto liderado por el percusionista Jorge Antúnez, que en su desarrollo como músico mantiene la idea de fraguar un relato íntimo ,basándose en el dominio de la multipercusión con un set completo y muy versátil, creando un universo propio donde convergen la <em>síncopa cubana</em>, el <em>soniquete flamenco</em>, la <em>armonía moderna</em>, la <em>síntesis electrónica</em> y las <em>proyecciones visuales</em>.
   </p>
   <div class="sello-logo">
     <img src="Recurso%206.png" alt="Sello Temperamentum">
   </div>
 </section>
-  <main id="contenido" class="contenedor-stacks">
-    <section class="tarjeta-stack">
-      <h2>Formación e instrumentación</h2>
-      <p>Aquí pondremos los integrantes y qué toca cada uno.</p>
-    </section>
 
     <section class="tarjeta-stack">
       <h2>Música, vídeos y descarga</h2>
