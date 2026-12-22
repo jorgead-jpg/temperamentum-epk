@@ -811,245 +811,73 @@
     });
   })();
 </script>
- <section class="tarjeta-bio-full" aria-label="Biografía de Jorge Antúnez">
-  <img
-    class="bio-foto-fondo"
-    src="Con2_.png"
-    alt="Fotografía de Jorge Antúnez"
-    onerror="this.style.display='none';"
-  >
-  <div class="bio-velo" aria-hidden="true"></div>
-
-  <div class="bio-interior">
-    <header class="bio-cabecera">
-      <p class="bio-eyebrow">Jorge Antúnez Ensamble · TEMPERAMENTUM</p>
-      <h2 class="bio-titulo">Conoce a Jorge Antúnez</h2>
-    </header>
-
-    <div class="bio-texto">
-      <p>
-        Percusionista y compositor con una trayectoria centrada en la multipercusión, el diálogo rítmico y la creación escénica. Su trabajo articula precisión técnica, escucha colectiva y una búsqueda constante de timbre.
-      </p>
-      <p>
-        Al frente de <em>Jorge Antúnez Ensamble</em>, concibe <em>TEMPERAMENTUM</em> como un espacio de cruce entre tradición y contemporaneidad, donde la escritura musical convive con la narrativa visual.
-      </p>
-    </div>
+ <section class="epk-bio-grid">
+  <div class="epk-bio-texto">
+    <p class="epk-bio-kicker">JORGE ANTÚNEZ ENSAMBLE · TEMPERAMENTUM</p>
+    <h2>Conoce a Jorge Antúnez</h2>
+    <p>Percusionista y compositor con una trayectoria centrada en la multipercusión, el diálogo rítmico y la creación escénica. Su trabajo articula precisión técnica, escucha colectiva y una búsqueda constante de timbre.</p>
+    <p>Al frente de <em>Jorge Antúnez Ensamble</em>, concibe <em>TEMPERAMENTUM</em> como un espacio de cruce entre tradición y contemporaneidad, donde la escritura musical convive con la narrativa visual.</p>
   </div>
-   <div class="bio-foto-wrap">
-  <img class="bio-foto-integrada" src="Con2_.png" alt="Fotografía de Jorge Antúnez">
-</div>
+
+  <div class="epk-bio-foto">
+    <img src="Con2_.png" alt="Fotografía de Jorge Antúnez">
+  </div>
 </section>
 
 <style>
-  .tarjeta-bio-full {
-    position: relative;
-    width: 100vw;
-    max-width: 100vw;
-    margin-left: calc(50% - 50vw);
-    margin-right: calc(50% - 50vw);
-    margin-top: 2rem;
-    margin-bottom: 0;
-    min-height: clamp(500px, 72vh, 780px);
-    padding: clamp(3rem, 7vw, 6rem) 2rem;
-    background-color: #090908;
-    color: #f3efe6;
-    box-sizing: border-box;
-    overflow: hidden;
-    display: flex;
+  .epk-bio-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
     align-items: center;
-    font-family: 'Jost', 'Century Gothic', sans-serif;
+    gap: 2.5rem;
+    max-width: 1160px;
+    margin: 3rem auto;
+    padding: 3rem 2rem;
+    background: #090908;
+    color: #f4f1ea;
   }
 
-  .bio-foto-fondo {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 25%;
-    z-index: 0;
-    pointer-events: none;
-  }
-
-  .bio-velo {
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    pointer-events: none;
-    background:
-      linear-gradient(
-        90deg,
-        rgba(9, 9, 8, 0.92) 0%,
-        rgba(9, 9, 8, 0.72) 55%,
-        rgba(9, 9, 8, 0.42) 100%
-      ),
-      linear-gradient(
-        180deg,
-        rgba(9, 9, 8, 0.55) 0%,
-        rgba(9, 9, 8, 0.25) 50%,
-        rgba(9, 9, 8, 0.85) 100%
-      );
-  }
-
-  .bio-interior {
-    position: relative;
-    z-index: 2;
-    width: 100%;
-    max-width: 1180px;
-    margin: 0 auto;
-  }
-
-  .bio-cabecera {
-    max-width: 680px;
-    margin-bottom: 1.5rem;
-  }
-
-  .bio-eyebrow {
-    margin: 0 0 0.55rem;
-    font-size: 0.82rem;
+  .epk-bio-kicker {
+    margin: 0 0 0.75rem;
+    font-size: 0.78rem;
     letter-spacing: 0.16em;
     text-transform: uppercase;
-    color: #c89d54;
+    opacity: 0.75;
   }
 
-  .bio-titulo {
-    margin: 0;
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: clamp(2.1rem, 4.4vw, 3.6rem);
+  .epk-bio-texto h2 {
+    margin: 0 0 1.25rem;
+    font-size: clamp(2.2rem, 4vw, 3.4rem);
+    line-height: 1.05;
     font-weight: 400;
-    line-height: 1.08;
-    letter-spacing: 0.03em;
-    color: #ffffff;
   }
 
-  .bio-texto {
-    max-width: 620px;
-    font-size: clamp(1rem, 1.3vw, 1.18rem);
-    line-height: 1.72;
-    color: rgba(243, 239, 230, 0.92);
+  .epk-bio-texto p {
+    margin: 0 0 1rem;
+    line-height: 1.65;
   }
 
-  .bio-texto p {
-    margin: 0 0 1.05rem;
+  .epk-bio-foto {
+    width: 100%;
+    max-width: 460px;
+    justify-self: center;
   }
 
-  .bio-texto p:last-child {
-    margin-bottom: 0;
+  .epk-bio-foto img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 520px;
+    object-fit: cover;
   }
 
-  .bio-texto em {
-    color: #e7cfa0;
-    font-style: italic;
-  }
-
-@media (max-width: 900px) {
-  .tarjeta-bio-full {
-    min-height: 750px;
-    padding: 2.5rem 1.25rem;
-    align-items: flex-end;
-  }
-
- .bio-foto-wrap {
-  position: relative;
-  width: 100%;
-  overflow: hidden;
-  background: #090908;
-}
-
-.bio-foto-integrada {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 620px;
-  object-fit: contain;
-  object-position: center top;
-  opacity: 0.9;
-}
-
-.bio-foto-wrap::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background:
-    linear-gradient(to right, #090908 0%, rgba(9, 9, 8, 0.35) 22%, rgba(9, 9, 8, 0) 50%, rgba(9, 9, 8, 0.45) 100%),
-    linear-gradient(to bottom, rgba(9, 9, 8, 0.25) 0%, rgba(9, 9, 8, 0) 20%, rgba(9, 9, 8, 0) 75%, #090908 100%);
-}
-
-    .bio-velo {
-      background: linear-gradient(
-        180deg,
-        rgba(9, 9, 8, 0.35) 0%,
-        rgba(9, 9, 8, 0.82) 55%,
-        rgba(9, 9, 8, 0.96) 100%
-      );
-    }
-
-    .bio-cabecera,
-    .bio-texto {
-      max-width: 100%;
+  @media (max-width: 860px) {
+    .epk-bio-grid {
+      grid-template-columns: 1fr;
+      padding: 2rem 1.25rem;
     }
   }
-  .tarjeta-bio-full.bio-dos-columnas {
-  display: grid !important;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr) !important;
-  align-items: center !important;
-  gap: 2.5rem !important;
-}
-
-.bio-foto-wrap {
-  max-width: 520px !important;
-  width: 100% !important;
-  justify-self: center !important;
-}
-
-.bio-foto-integrada {
-  width: 100% !important;
-  max-height: 540px !important;
-  height: auto !important;
-  object-fit: contain !important;
-}
-  section.tarjeta-bio-full,
-.tarjeta-bio-full {
-  display: grid !important;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr) !important;
-  align-items: center !important;
-  gap: 2.5rem !important;
-  width: 100% !important;
-  max-width: 1200px !important;
-  margin: 2rem auto !important;
-  padding: 3rem 2rem !important;
-  min-height: 0 !important;
-  background: #090908 !important;
-  overflow: hidden !important;
-}
-
-.tarjeta-bio-full .bio-foto-wrap,
-.bio-foto-wrap {
-  width: 100% !important;
-  max-width: 460px !important;
-  justify-self: center !important;
-  overflow: hidden !important;
-}
-
-.tarjeta-bio-full .bio-foto-integrada,
-.bio-foto-integrada {
-  display: block !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  max-height: 500px !important;
-  height: auto !important;
-  object-fit: contain !important;
-}
-
-@media (max-width: 900px) {
-  section.tarjeta-bio-full,
-  .tarjeta-bio-full {
-    grid-template-columns: 1fr !important;
-  }
-}
 </style>
-  </main>
 
 </body>
 </html>
