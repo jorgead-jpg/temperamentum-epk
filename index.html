@@ -811,7 +811,15 @@
     });
   })();
 </script>
-  <section class="tarjeta-bio-full" aria-label="Biografía de Jorge Antúnez">
+ <section class="tarjeta-bio-full" aria-label="Biografía de Jorge Antúnez">
+  <img
+    class="bio-foto-fondo"
+    src="Con2_.png"
+    alt="Fotografía de Jorge Antúnez"
+    onerror="this.style.display='none';"
+  >
+  <div class="bio-velo" aria-hidden="true"></div>
+
   <div class="bio-interior">
     <header class="bio-cabecera">
       <p class="bio-eyebrow">Jorge Antúnez Ensamble · TEMPERAMENTUM</p>
@@ -841,7 +849,31 @@
     min-height: clamp(500px, 72vh, 780px);
     padding: clamp(3rem, 7vw, 6rem) 2rem;
     background-color: #090908;
-    background-image:
+    color: #f3efe6;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    font-family: 'Jost', 'Century Gothic', sans-serif;
+  }
+
+  .bio-foto-fondo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .bio-velo {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background:
       linear-gradient(
         90deg,
         rgba(9, 9, 8, 0.92) 0%,
@@ -853,22 +885,12 @@
         rgba(9, 9, 8, 0.55) 0%,
         rgba(9, 9, 8, 0.25) 50%,
         rgba(9, 9, 8, 0.85) 100%
-      ),
-      url('_Con2.png');
-    background-size: cover;
-    background-position: center 25%;
-    background-repeat: no-repeat;
-    color: #f3efe6;
-    box-sizing: border-box;
-    overflow-x: clip;
-    display: flex;
-    align-items: center;
-    font-family: 'Jost', 'Century Gothic', sans-serif;
+      );
   }
 
   .bio-interior {
     position: relative;
-    z-index: 1;
+    z-index: 2;
     width: 100%;
     max-width: 1180px;
     margin: 0 auto;
@@ -922,15 +944,19 @@
       min-height: 460px;
       padding: 2.5rem 1.25rem;
       align-items: flex-end;
-      background-image:
-        linear-gradient(
-          180deg,
-          rgba(9, 9, 8, 0.35) 0%,
-          rgba(9, 9, 8, 0.82) 55%,
-          rgba(9, 9, 8, 0.96) 100%
-        ),
-        url('_Con2.png');
-      background-position: center top;
+    }
+
+    .bio-foto-fondo {
+      object-position: center top;
+    }
+
+    .bio-velo {
+      background: linear-gradient(
+        180deg,
+        rgba(9, 9, 8, 0.35) 0%,
+        rgba(9, 9, 8, 0.82) 55%,
+        rgba(9, 9, 8, 0.96) 100%
+      );
     }
 
     .bio-cabecera,
