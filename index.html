@@ -1009,6 +1009,45 @@
   height: auto !important;
   object-fit: contain !important;
 }
+  section.tarjeta-bio-full,
+.tarjeta-bio-full {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr) !important;
+  align-items: center !important;
+  gap: 2.5rem !important;
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 2rem auto !important;
+  padding: 3rem 2rem !important;
+  min-height: 0 !important;
+  background: #090908 !important;
+  overflow: hidden !important;
+}
+
+.tarjeta-bio-full .bio-foto-wrap,
+.bio-foto-wrap {
+  width: 100% !important;
+  max-width: 460px !important;
+  justify-self: center !important;
+  overflow: hidden !important;
+}
+
+.tarjeta-bio-full .bio-foto-integrada,
+.bio-foto-integrada {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  max-height: 500px !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+@media (max-width: 900px) {
+  section.tarjeta-bio-full,
+  .tarjeta-bio-full {
+    grid-template-columns: 1fr !important;
+  }
+}
 </style>
   </main>
 
