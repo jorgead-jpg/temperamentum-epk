@@ -939,18 +939,23 @@
     font-style: italic;
   }
 
-  @media (max-width: 900px) {
-    .tarjeta-bio-full {
-      min-height: 750px;
-      padding: 2.5rem 1.25rem;
-      align-items: flex-end;
-    }
+@media (max-width: 900px) {
+  .tarjeta-bio-full {
+    min-height: 750px;
+    padding: 2.5rem 1.25rem;
+    align-items: flex-end;
+  }
 
-      .bio-foto-fondo {
-        object-fit: contain !important;
-        object-position: center top !important;
+  .bio-foto-fondo {
+    position: relative;
+    width: 100%;
+    height: auto;
+    max-height: 700px;
+    object-fit: contain !important;
+    object-position: center top !important;
+    display: block;
+  }
 }
-    }
 
     .bio-velo {
       background: linear-gradient(
