@@ -811,30 +811,39 @@
     });
   })();
 </script>
- <section class="epk-bio-grid">
-  <div class="epk-bio-texto">
-    <p class="epk-bio-kicker">JORGE ANTÚNEZ ENSAMBLE · TEMPERAMENTUM</p>
-    <h2>Conoce a Jorge Antúnez</h2>
-    <p>Percusionista y compositor con una trayectoria centrada en la multipercusión, el diálogo rítmico y la creación escénica. Su trabajo articula precisión técnica, escucha colectiva y una búsqueda constante de timbre.</p>
-    <p>Al frente de <em>Jorge Antúnez Ensamble</em>, concibe <em>TEMPERAMENTUM</em> como un espacio de cruce entre tradición y contemporaneidad, donde la escritura musical convive con la narrativa visual.</p>
-  </div>
+<section class="epk-bio-grid">
+  <div class="epk-bio-inner">
+    <div class="epk-bio-texto">
+      <p class="epk-bio-kicker">JORGE ANTÚNEZ ENSAMBLE · TEMPERAMENTUM</p>
+      <h2>Conoce a Jorge Antúnez</h2>
+      <p>Percusionista y compositor con una trayectoria centrada en la multipercusión, el diálogo rítmico y la creación escénica. Su trabajo articula precisión técnica, escucha colectiva y una búsqueda constante de timbre.</p>
+      <p>Al frente de <em>Jorge Antúnez Ensamble</em>, concibe <em>TEMPERAMENTUM</em> como un espacio de cruce entre tradición y contemporaneidad, donde la escritura musical convive con la narrativa visual.</p>
+    </div>
 
-  <div class="epk-bio-foto">
-    <img src="Con2_.png" alt="Fotografía de Jorge Antúnez">
+    <div class="epk-bio-foto">
+      <img src="Con2_.png" alt="Fotografía de Jorge Antúnez">
+    </div>
   </div>
 </section>
 
 <style>
   .epk-bio-grid {
+    width: 100%;
+    margin: 3rem 0 0;
+    padding: clamp(3.5rem, 6vw, 5.5rem) 0;
+    background: #090908;
+    color: #f4f1ea;
+    overflow-x: clip;
+  }
+
+  .epk-bio-inner {
     display: grid;
     grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
     align-items: center;
     gap: 2.5rem;
     max-width: 1160px;
-    margin: 3rem auto;
-    padding: 3rem 2rem;
-    background: #090908;
-    color: #f4f1ea;
+    margin: 0 auto;
+    padding: 0 2rem;
   }
 
   .epk-bio-kicker {
@@ -858,9 +867,20 @@
   }
 
   .epk-bio-foto {
+    position: relative;
     width: 100%;
-    max-width: 460px;
+    max-width: 480px;
     justify-self: center;
+  }
+
+  .epk-bio-foto::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(to right, #090908 0%, rgba(9, 9, 8, 0) 18%, rgba(9, 9, 8, 0) 82%, #090908 100%),
+      linear-gradient(to bottom, #090908 0%, rgba(9, 9, 8, 0) 14%, rgba(9, 9, 8, 0) 84%, #090908 100%);
   }
 
   .epk-bio-foto img {
@@ -869,12 +889,13 @@
     height: auto;
     max-height: 520px;
     object-fit: cover;
+    filter: contrast(1.05) brightness(0.96);
   }
 
   @media (max-width: 860px) {
-    .epk-bio-grid {
+    .epk-bio-inner {
       grid-template-columns: 1fr;
-      padding: 2rem 1.25rem;
+      padding: 0 1.25rem;
     }
   }
 </style>
