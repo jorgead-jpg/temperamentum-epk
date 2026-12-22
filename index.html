@@ -946,15 +946,31 @@
     align-items: flex-end;
   }
 
-  .bio-foto-fondo {
-    position: relative;
-    width: 100%;
-    height: auto;
-    max-height: 700px;
-    object-fit: contain !important;
-    object-position: center top !important;
-    display: block;
-  }
+ .bio-foto-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #090908;
+}
+
+.bio-foto-integrada {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 620px;
+  object-fit: contain;
+  object-position: center top;
+  opacity: 0.9;
+}
+
+.bio-foto-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(to right, #090908 0%, rgba(9, 9, 8, 0.35) 22%, rgba(9, 9, 8, 0) 50%, rgba(9, 9, 8, 0.45) 100%),
+    linear-gradient(to bottom, rgba(9, 9, 8, 0.25) 0%, rgba(9, 9, 8, 0) 20%, rgba(9, 9, 8, 0) 75%, #090908 100%);
 }
 
     .bio-velo {
