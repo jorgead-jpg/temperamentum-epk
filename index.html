@@ -820,7 +820,11 @@
   >
   <div class="epk-bio-overlay" aria-hidden="true"></div>
 
-  <p class="epk-bio-kicker epk-bio-kicker--top">JORGE ANTÚNEZ ENSAMBLE · TEMPERAMENTUM</p>
+  <p class="epk-bio-kicker--top">
+  <span class="kicker-ensamble">Jorge Antúnez Ensamble</span>
+  <span class="kicker-sep">-</span>
+  <span class="kicker-temp">TEMPERAMENTUM</span>
+</p>
   <div class="epk-bio-content">
     <h2>Conoce a Jorge Antúnez</h2>
     <p>Percusionista y compositor con una trayectoria centrada en la multipercusión, el diálogo rítmico y la creación escénica. Su trabajo articula precisión técnica, escucha colectiva y una búsqueda constante de timbre.</p>
@@ -886,13 +890,47 @@
     box-sizing: border-box;
   }
 
-  .epk-bio-kicker {
-    margin: 0 0 0.7rem;
-    max-width: 44ch;
-    font-size: 0.75rem;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    opacity: 0.76;
+  .epk-bio-kicker--top {
+  position: absolute;
+  top: 1rem;
+  left: 2.5rem;
+  z-index: 3;
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.epk-bio-kicker--top .kicker-ensamble {
+  color: #f4f1ea;
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.epk-bio-kicker--top .kicker-sep {
+  color: rgba(244, 241, 234, 0.55);
+  font-size: 0.85rem;
+}
+
+.epk-bio-kicker--top .kicker-temp {
+  color: #b89456;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.86rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 860px) {
+  .epk-bio-kicker--top {
+    position: static;
+    padding: 1rem 1.25rem 0;
+    flex-wrap: wrap;
+    white-space: normal;
+  }
+}
   }
 
   .epk-bio-content h2 {
